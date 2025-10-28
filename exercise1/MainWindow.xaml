@@ -1,0 +1,22 @@
+﻿<Window x:Class="exercise1.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:exercise1"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <StackPanel>
+            <Button x:Name="StartRace" Content="Запустить гонку данных" 
+                    Margin="10" Click="StartRaceClick"/>
+            <Button x:Name="StartSafety" Content="Запустить безопасное добавление" 
+                    Margin="10" Click="StartSafetyClick"/>
+            <Button x:Name="CheckMonitor" Content="Проверить монитор с таймаутом"
+                    Margin="10" Click="CheckMonitorClick"/>
+
+            <TextBlock Text="Результаты:" FontSize="16" Margin="0,0,0,10"/>
+            <ListBox x:Name="listBox" Height="200" Margin="0,0,0,10"/>
+        </StackPanel>
+    </Grid>
+</Window>
